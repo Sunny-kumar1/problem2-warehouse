@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+ml/lead_features_sample.csv
+RECORDING_GUIDE.md
+RECORDING_GUIDE.pdf
+*.log
